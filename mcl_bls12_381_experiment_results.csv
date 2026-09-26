@@ -1,0 +1,65 @@
+﻿Parameter,Value
+Curve,BLS12-381
+Python version,"3.11.5 (tags/v3.11.5:cce6ba9, Aug 24 2023, 14:38:34) [MSC v.1936 64 bit (AMD64)]"
+Python executable,D:\Program Files\Python311\python.exe
+PyMCL version,1.0.2
+Platform,Windows-10-10.0.19045-SP0
+Processor,"Intel64 Family 6 Model 60 Stepping 3, GenuineIntel"
+Machine,AMD64
+Warmup,100
+Rounds,30
+Batch size,100
+Timed calls,3000
+Warmup calls,10000
+Curve order,52435875175126190479447740508185965837690552500527637822603658699938581184513
+Curve order bit length,255
+Hash message,BLS12-381 hash-to-group benchmark message
+Hash message length (bytes),41
+G1 point doubling average (ms),0.0024145666666666667
+G1 point doubling median (ms),0.002407
+G1 point doubling stdev (ms),3.379826901641196e-05
+G1 point doubling min (ms),0.002399
+G1 point doubling max (ms),0.0025910000000000004
+G1 scalar multiplication average (ms),0.23592396666666665
+G1 scalar multiplication median (ms),0.2152525
+G1 scalar multiplication stdev (ms),0.04863499763685387
+G1 scalar multiplication min (ms),0.21197400000000002
+G1 scalar multiplication max (ms),0.398411
+Hash-to-G1 average (ms),0.48521953333333334
+Hash-to-G1 median (ms),0.43311599999999995
+Hash-to-G1 stdev (ms),0.12026995687797465
+Hash-to-G1 min (ms),0.385118
+Hash-to-G1 max (ms),0.771037
+G2 point doubling average (ms),0.004584466666666667
+G2 point doubling median (ms),0.0037455
+G2 point doubling stdev (ms),0.0016401912784443945
+G2 point doubling min (ms),0.003408
+G2 point doubling max (ms),0.010038
+G2 scalar multiplication average (ms),0.44730916666666665
+G2 scalar multiplication median (ms),0.39219099999999996
+G2 scalar multiplication stdev (ms),0.10761677941918477
+G2 scalar multiplication min (ms),0.380625
+G2 scalar multiplication max (ms),0.771395
+Hash-to-G2 average (ms),0.7801425333333333
+Hash-to-G2 median (ms),0.716968
+Hash-to-G2 stdev (ms),0.15555139543455335
+Hash-to-G2 min (ms),0.6432450000000001
+Hash-to-G2 max (ms),1.1943750000000002
+GT multiplication average (ms),0.0067514666666666666
+GT multiplication median (ms),0.006651
+GT multiplication stdev (ms),0.00048507288704598454
+GT multiplication min (ms),0.006411
+GT multiplication max (ms),0.008987
+GT exponentiation average (ms),0.6547221
+GT exponentiation median (ms),0.614879
+GT exponentiation stdev (ms),0.09949201635180724
+GT exponentiation min (ms),0.5990510000000001
+GT exponentiation max (ms),1.00244
+Pairing average (ms),1.9541282333333334
+Pairing median (ms),1.9519335
+Pairing stdev (ms),0.014633055823606437
+Pairing min (ms),1.937487
+Pairing max (ms),1.993991
+G1 serialized size (bytes),48
+G2 serialized size (bytes),96
+GT serialized size (bytes),576
